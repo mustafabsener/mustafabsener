@@ -45,10 +45,6 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mustafabsener&hide_border=true&border_radius=10&background=0C0A08&ring=FF7900&fire=FF7900&currStreakLabel=FF7900&sideLabels=A79B8D&currStreakNum=F8F6F0&sideNums=F8F6F0&dates=A79B8D" alt="GitHub contribution streak"/>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=mustafabsener&label=Profile+views&color=ff7900&style=flat-square" height="22" alt="Profile views"/>
 </p>
 
